@@ -58,4 +58,5 @@ In the project directory, you can run:
 - [React](https://reactjs.org/)
 - [Vite](https://vitejs.dev/)
 - [Bootstrap](https://getbootstrap.com/)
-- [ESLint](https://eslint.org/)
+- [ESLint](https://eslint.org/)# react-paging
+Demonstrating CRUD functionalities with Pagination
